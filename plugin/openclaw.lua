@@ -8,8 +8,8 @@ return {
   },
   opts = {
     -- OpenClaw Gateway URL (Tailscale or local)
-    url = "ws://100.94.174.31:18789",
-    token = "2ad5ebdaa4cae8154fb344b447c4e9415b07283e3fd5a4cb",
+    url = "ws://localhost:18789",
+    token = "ТВОЙ_ТОКЕН",
     -- Default prompt prefix
     prompt_prefix = "Объясни этот код:",
     -- Auto-deliver responses

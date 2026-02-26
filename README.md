@@ -10,7 +10,7 @@ Neovim плагин для интеграции с OpenClaw AI ассистен�
 {
   "KiboMibo/openclaw.nvim",
   opts = {
-    url = "ws://100.94.174.31:18789",  -- твой Tailscale IP
+    url = "ws://127.0.0.1:18789",
     token = "твой-токен",
     prompt_prefix = "Объясни этот код:",
   }
